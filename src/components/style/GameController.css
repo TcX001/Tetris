@@ -1,0 +1,12 @@
+/* Hidden keyboard-capture input — must keep position:fixed to stay out of layout flow */
+.GameController {
+  position: fixed;
+  top: -200px;
+  left: -200px;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+  border: none;
+  outline: none;
+}

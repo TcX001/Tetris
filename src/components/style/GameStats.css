@@ -1,0 +1,44 @@
+/* Stat label */
+.stat {
+    background: rgba(124, 131, 253, 0.08);
+    border: 1px solid rgba(124, 131, 253, 0.2);
+    border-bottom: none;
+    border-radius: 5px 5px 0 0;
+    padding: 4px 8px 2px 8px;
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #8A8A8A;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.GameStats {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    list-style-type: none;
+    color: #E8E8E8;
+    font-family: 'Inter', sans-serif;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.GameStats__right {
+    text-align: left;
+}
+
+/* Stat value */
+.GameStats .value {
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    font-weight: 800;
+    color: #7C83FD;
+    background: rgba(124, 131, 253, 0.08);
+    border: 1px solid rgba(124, 131, 253, 0.2);
+    border-top: none;
+    border-radius: 0 0 5px 5px;
+    padding: 2px 8px 6px 8px;
+    margin-bottom: 6px;
+}

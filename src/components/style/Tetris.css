@@ -1,0 +1,29 @@
+/* Tetris: board on left, sidebar on right — flex row */
+.Tetris {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  justify-content: center;
+  width: 100%;
+}
+
+.Tetris__sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+  flex-shrink: 0;
+  min-width: 90px;
+}
+
+/* On very small screens, shrink sidebar further */
+@media (max-width: 420px) {
+  .Tetris {
+    gap: 6px;
+  }
+
+  .Tetris__sidebar {
+    min-width: 70px;
+  }
+}

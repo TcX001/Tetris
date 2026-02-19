@@ -1,0 +1,20 @@
+/* 
+  Board size scales with the available space.
+  Columns = 10, Rows = 20 → height is always 2× the width.
+  Use CSS custom properties so both Board and GameStats/Preview stay in sync.
+*/
+:root {
+  --board-width: min(180px, 38vw);
+  --board-height: calc(var(--board-width) * 2);
+}
+
+.Board {
+  display: grid;
+  grid-gap: 1px;
+  width: var(--board-width);
+  height: var(--board-height);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  flex-shrink: 0;
+}

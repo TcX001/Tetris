@@ -1,0 +1,17 @@
+.Preview {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 5px;
+  padding: 4px;
+  margin-bottom: 4px;
+  display: inline-block;
+}
+
+.Preview-board {
+  display: grid;
+  grid-gap: 1px;
+  grid-template-rows: repeat(4, 1fr);
+  grid-template-columns: repeat(4, 1fr);
+  width: clamp(44px, 10vw, 60px);
+  height: clamp(44px, 10vw, 60px);
+}

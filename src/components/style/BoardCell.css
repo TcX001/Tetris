@@ -1,0 +1,62 @@
+.BoardCell {
+  width: auto;
+  border-radius: 3px;
+  /* slight radius only, not circular */
+  position: relative;
+}
+
+.tetromino {
+  border-top: 2px solid rgba(255, 255, 255, 0.25);
+  border-left: 2px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.35);
+  border-right: 2px solid rgba(0, 0, 0, 0.3);
+}
+
+.tetromino .Sparkle {
+  position: absolute;
+  z-index: 10;
+  width: 5px;
+  height: 5px;
+  left: 2px;
+  top: 2px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+}
+
+.tetromino.ghost {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.tetromino.ghost .Sparkle {
+  opacity: 0;
+}
+
+/* Piece colors */
+.tetromino__i {
+  background-color: #50E3E6;
+}
+
+.tetromino__j {
+  background-color: #5B8FE8;
+}
+
+.tetromino__l {
+  background-color: #F0A030;
+}
+
+.tetromino__o {
+  background-color: #F0D824;
+}
+
+.tetromino__s {
+  background-color: #30D350;
+}
+
+.tetromino__t {
+  background-color: #9B59C6;
+}
+
+.tetromino__z {
+  background-color: #F050C3;
+}
